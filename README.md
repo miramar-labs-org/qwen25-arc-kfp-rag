@@ -1,5 +1,7 @@
 # qwen25-arc-kfp-rag
 
+**Eval-gated RAG pipeline on Kubeflow: across 5 iterations, faithfulness rose 3.10 → 4.80/5, citation coverage 0.48 → 0.96 and unsupported claims fell 0.60 → 0.10, with Recall@5 at 1.0.**
+
 [![Open in JupyterLab](https://img.shields.io/badge/Open%20in-JupyterLab-F37626?logo=jupyter&logoColor=white)](http://localhost:8888/lab/tree/git-miramar-labs-org/projects/qwen25-arc-kfp-rag/notebook.ipynb)  [![Deploy to KFP](https://github.com/miramar-labs-org/qwen25-arc-kfp-rag/actions/workflows/deploy-to-kfp.yaml/badge.svg)](https://github.com/miramar-labs-org/qwen25-arc-kfp-rag/actions/workflows/deploy-to-kfp.yaml)  [![Undeploy from KFP](https://github.com/miramar-labs-org/qwen25-arc-kfp-rag/actions/workflows/undeploy-from-kfp.yaml/badge.svg)](https://github.com/miramar-labs-org/qwen25-arc-kfp-rag/actions/workflows/undeploy-from-kfp.yaml)  [![last run](https://img.shields.io/badge/last%20run-run--005%20PASS-brightgreen)](runs/RUNS.md)
 
 | | |
